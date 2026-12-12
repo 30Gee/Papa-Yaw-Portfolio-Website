@@ -253,3 +253,51 @@ section a {
     border-left: 3px solid #7a1f2b;
     padding-left: 12px;
 }
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    nav ul {
+        gap: 16px;
+    }
+
+    #home {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 32px;
+    }
+
+    .photo {
+        flex: none;
+        width: 100%;
+    }
+    #home h2 {
+        font-size: 38px;
+    }
+
+    #home h3 {
+        font-size: 26px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    #achievements,
+    #certificates,
+    #interests ul {
+        grid-template-columns: 1fr;
+    }
+
+    #gallery img {
+        width: 100%;
+        height: auto;
+    }
+
+    section a {
+        overflow-wrap: anywhere;
+    }
+}
