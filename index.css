@@ -301,3 +301,41 @@ section a {
         overflow-wrap: anywhere;
     }
 }
+
+.menu-button {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .menu-button {
+        display: block;
+        font-size: 28px;
+        color: #161616;
+        background: none;
+        border: none;
+        cursor: pointer;
+    }
+
+    .menu-button:hover,
+    .menu-button[aria-expanded="true"] {
+        color: #7a1f2b;
+    }
+
+    nav {
+        display: none;
+        width: 100%;
+    }
+
+    nav.open {
+        display: block;
+    }
+
+    nav ul {
+        flex-direction: column;
+    }
+}
